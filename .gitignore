@@ -28,3 +28,6 @@ Thumbs.db
 .llm-chat-history/
 .vercel
 .env*
+
+.vercel
+.env*

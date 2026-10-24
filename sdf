@@ -1,0 +1,9 @@
+* [33m2a20858[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m fix: update Vercel deployment configuration
+[31m|[m * [33m8968ac8[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m Bump shivammathur/setup-php (#1)
+[31m|[m[31m/[m  
+* [33m1432167[m fix: update vercel storage path and enable vite build
+* [33m1044050[m fix: update vercel-php to 0.7.4 for php 8.3 and node 20 support
+* [33m8eef31b[m update project cuti
+* [33m808a885[m Add LeaveFlow project documentation
+* [33m20c7df2[m Update gitignore rules
+* [33m0421bb3[m fix: remove php 8.5 from tests matrix to fix GH actions error
