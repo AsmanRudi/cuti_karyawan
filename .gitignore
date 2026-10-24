@@ -26,3 +26,5 @@ Homestead.json
 Homestead.yaml
 Thumbs.db
 .llm-chat-history/
+.vercel
+.env*
